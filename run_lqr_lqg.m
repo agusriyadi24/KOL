@@ -2,7 +2,6 @@
 %% RUN_LQR_LQG.M
 % Simulasi & desain LQR-LQG untuk sistem pegas–massa–peredam
 
-
 clear; close all; clc;
 
 %% 1) Parameter Plant (ubah sesuai data sebenarnya)
